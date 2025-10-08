@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/frontendr-react/static/css/main.e490cb95.css",
+    "main.js": "/frontendr-react/static/js/main.d48d5155.js",
+    "static/media/OIP.webp": "/frontendr-react/static/media/OIP.acb97da1436b1de80b6e.webp",
+    "index.html": "/frontendr-react/index.html",
+    "main.e490cb95.css.map": "/frontendr-react/static/css/main.e490cb95.css.map",
+    "main.d48d5155.js.map": "/frontendr-react/static/js/main.d48d5155.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e490cb95.css",
+    "static/js/main.d48d5155.js"
+  ]
+}
