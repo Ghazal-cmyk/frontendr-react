@@ -1,0 +1,23 @@
+.search-btn {
+  background-color: #5f5dce !important;
+  border: none;
+}
+.search-btn:hover {
+  background-color: #4b49a9 !important;
+}
+.google-btn {
+  background-color: #965dbd !important;
+  color: white !important;
+  border: none;
+}
+.google-btn:hover {
+  background-color: #965dbd !important;
+.facebook-btn {
+   background-color: #965dbd !important;
+  color: white !important;
+  border: none;
+}
+.facebook-btn:hover {
+  background-color: #965dbd !important;
+}
+}

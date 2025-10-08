@@ -1,0 +1,69 @@
+/* الخلفية */
+.gradient-custom {
+  background-color: #5b66a8ff; /* غامق */
+}
+
+/* الكارد */
+.card {
+  background-color: #3a3ab0; /* غامق للكارد */
+  color: white;
+  border-radius: 1rem;
+}
+
+/* الحقول */
+.form-control {
+  background-color: #2a2a5c;
+  color: white;
+  border: none;
+}
+
+.form-control:focus {
+  background-color: #3a3ab0;
+  color: white;
+  outline: none;
+  box-shadow: none;
+}
+
+/* زر Sign Up */
+.btn-primary {
+  background-color: #5f5dce;
+  border: none;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #4745a8;
+}
+
+/* زر Facebook */
+.facebook-btn {
+  background-color: #a96ebb;
+  color: white;
+  font-weight: bold;
+}
+
+.facebook-btn:hover {
+  background-color: #8958b8;
+  color: white;
+}
+
+/* زر Google */
+.google-btn {
+  background-color: #8958b8;
+  color: white;
+  font-weight: bold;
+}
+
+.google-btn:hover {
+  background-color: #a33227;
+  color: white;
+}
+
+/* الرابط */
+.text-primary {
+  color: #f3eded;
+}
+
+.text-primary:hover {
+  color: #ff8880;
+}

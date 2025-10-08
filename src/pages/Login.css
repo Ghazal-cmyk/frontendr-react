@@ -1,0 +1,60 @@
+/* زر تسجيل الدخول */
+.btn-outline-light {
+  background-color: #5f5dce;
+  border: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: #4745a8;
+  color: white;
+}
+
+/* زر Facebook */
+.facebook-btn {
+  background-color: #3b5998;
+  color: white;
+  font-weight: bold;
+}
+
+.facebook-btn:hover {
+  background-color: #2d4373;
+  color: white;
+}
+
+/* زر Google */
+.google-btn {
+  background-color: #db4437;
+  color: white;
+  font-weight: bold;
+}
+
+.google-btn:hover {
+  background-color: #a33227;
+  color: white;
+}
+
+/* الحقول النصية */
+.form-control {
+  background-color: #2a2a5c;
+  color: white;
+  border: none;
+}
+
+.form-control:focus {
+  background-color: #3a3ab0;
+  color: white;
+  outline: none;
+  box-shadow: none;
+}
+
+/* الرابط */
+.text-red-50 {
+  color: #ffcccb;
+}
+
+.text-red-50:hover {
+  color: #ff8880;
+}
